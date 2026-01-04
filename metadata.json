@@ -1,0 +1,9 @@
+{
+  "name": "Glimmer - AI Video Messaging",
+  "description": "A Loom-like video recording and messaging app that uses Gemini AI to generate titles, summaries, and action items from your screen recordings.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ]
+}
